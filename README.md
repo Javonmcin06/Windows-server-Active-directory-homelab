@@ -8,20 +8,21 @@ The purpose of this lab was to develop practical IT support and systems administ
 
 The lab includes Active Directory Domain Services, DNS, DHCP, Group Policy, user and group management, shared folders, and NTFS permissions. It also includes a Help Desk troubleshooting simulation.
 
-Lab Environment
+## Lab Environment
 
-Component     	     Configuration
-Virtualization	     VMware Workstation
-Server OS	           Windows Server 2025 Standard Evaluation
-Client OS	           Windows 11 Pro
-Domain Controller  	 DC01
-Client Workstation 	 PC01
-Domain Name      	   mcintosh.local
-NetBIOS Name	       MCINTOSH
-Network	             192.168.10.0/24
-Virtual Network	     VMnet2 (Host-only)
-DC01 IP Address	     192.168.10.10
-DHCP Address Pool	   192.168.10.100–192.168.10.200
+| Component    | 	  Configuration |
+|---|---|
+|Virtualization	| VMware Workstation |
+|Server OS	    |    Windows Server 2025 Standard Evaluation |
+|Client OS	    |   Windows 11 Pro |
+|Domain Controller  |	 DC01 |
+|Client Workstation | PC01 |
+|Domain Name      	| mcintosh.local |
+|NetBIOS Name	      |  MCINTOSH |
+|Network	          |  192.168.10.0/24 |
+|Virtual Network	  |  VMnet2 (Host-only) |
+|DC01 IP Address	  |  192.168.10.10 |
+|DHCP Address Pool  | 192.168.10.100–192.168.10.200 |
 
 Network Topology
 
