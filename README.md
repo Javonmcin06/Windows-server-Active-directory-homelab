@@ -1,4 +1,4 @@
-# Windows-server---Active-directory-Windows Server & Active Directory Home Lab
+# Windows Server - Active Directory Home Lab
 
 Project Overview
 
